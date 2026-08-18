@@ -59,6 +59,16 @@
       "skills": [
         "./skills/claude-academy-guide"
       ]
+    },
+    {
+      "name": "aurix-dev-skills",
+      "description": "Curated web development skills for AURIX: distinctive UI/frontend design direction and Playwright-based web app testing",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/frontend-design",
+        "./skills/webapp-testing"
+      ]
     }
   ]
 }
